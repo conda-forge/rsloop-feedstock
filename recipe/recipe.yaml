@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "0.1.70"
+  version: "0.1.71"
 
 package:
   name: rsloop
@@ -9,7 +9,7 @@ package:
 
 source:
   - url: https://pypi.org/packages/source/r/rsloop/rsloop-${{ version }}.tar.gz
-    sha256: 4f7d7dd29044b2c0c70ac0ff9e58c7973ca697c950fad0155d266d51d0496632
+    sha256: 11afed3efb2b6cfd878ba1a855173d4d3fd95b69e3a00b5651c43a6f61f0cd38
 
 build:
   number: 0
